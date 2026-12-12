@@ -27,8 +27,8 @@
     "oxlint-tsgolint": "^7.0.2009",
     "release-it": "^21.2.0",
     "sort-package-json": "^3.7.1",
-    "stylelint": "^17.16.0",
-    "stylelint-config-standard-scss": "^17.0.0",
+    "stylelint": "^18.2.0",
+    "stylelint-config-standard-scss": "^18.0.0",
     "tsdown": "^0.23.10"
   },
   "lint-staged": {

@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-**checkstyle-config** — Shared Checkstyle configuration for all iQKV Foundation Java projects. Published to Maven Central as `com.iqkv:checkstyle-config` and consumed by every service via `maven-checkstyle-plugin`.
+**checkstyle-config** — Shared Checkstyle configuration for all iQ Key Value Java projects. Published to Maven Central as `com.iqkv:checkstyle-config` and consumed by every service via `maven-checkstyle-plugin`.
 
 **Key characteristics:**
 
